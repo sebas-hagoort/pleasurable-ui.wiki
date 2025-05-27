@@ -13,4 +13,17 @@ Of check het live: https://pleasurable-ui-jby7.onrender.com/
 
 **Vet toch!**
 
-Dit is me gelukt dankzij [deze video](https://www.youtube.com/watch?v=Bq5GVrXO6jE&t=1668s) van Cyd, waarin ze uitleg geeft over view-transitions. Dus dikke shoutout naar Cyd! Goed, introductie klaar - tijd om uit te leggen hoe ik dit werkend heb gekregen!
+## Uitleg
+
+Als eerste was het belangrijk om te werken met ::view-transition-name. Dit is zodat ik tussen specifieke elementen kan transitionen, dus - van iets, naar iets.
+
+**_Homepage:_**
+* `<article class="gift-box" style="view-transition-name: card-{{ gift.id }};">`
+Ik geef hier een view transtition mee voor een andere element, dit is niet belangrijk voor de view transition 'bloem', maar is wel nodig omdat het wordt gebruikt in de view transition.
+
+* `<div class="flower" height="138" width="129" style="view-transition-name: flower;"></div>`
+Dit is het belangrijkste! Dit is de bloem waarop de view transition gaat gebeuren.
+
+**_Profile:_**
+
+Dit is me allemaal gelukt dankzij [deze video](https://www.youtube.com/watch?v=Bq5GVrXO6jE&t=1668s) van Cyd, waarin ze uitleg geeft over view-transitions. Dus dikke shoutout naar Cyd! Goed, introductie klaar - tijd om uit te leggen hoe ik dit werkend heb gekregen!
