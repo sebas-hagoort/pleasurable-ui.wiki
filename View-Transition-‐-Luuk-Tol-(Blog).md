@@ -42,7 +42,64 @@ Stukje code in profile waar de bloem naar toe transitioned, dit is erg belangrij
 
 Key, nu dat allemaal is gedaan, gaan we aan het vette beginnen. Als je wil kan je mijn volledige code hier zien:
 
-https://github.com/Sebastiaan-hva/pleasurable-ui/blob/a41553006a0ff40578d7979bdfad1e7d2c2638d7/public/css/stylesheet.css#L343-L395
+`/* -------------------------------- AMIMATIE: VIEW TRANSITION (FLOWER) ----------------------------------- */`
+
+`html:active-view-transition-type(home-to-profile),`
+`html:active-view-transition-type(profile-to-home) {`
+
+
+`} /* Moet ik nog bouwen in js, hier komt onderstaande code in tot aan de flower animatie keyframes*/`
+
+
+`/* Alles naast de flower group, fade out in 1.4s*/`
+`::view-transition-new(root),`
+`::view-transition-old(root) {`
+    `animation-duration: 0.1s;`
+    `animation-fill-mode: both;`
+    `animation-timing-function: ease-in;`
+`}`
+
+
+`/* De flower-group een z-index meegeven zodat deze boven alles staat*/`
+`::view-transition-group(flower){`
+    `z-index: 1000;`
+`}`
+
+
+`::view-transition-new(flower),`
+`::view-transition-old(flower){`
+    `animation-duration: 0.8s;`
+    `animation-fill-mode: both;`
+    `animation-name: flower-rotate;`
+    `animation-timing-function: ease-in;`
+    `overflow: clip;`
+    `object-fit: cover;`
+    `cursor: none;`
+`}`
+`/* Alle groups en de duration van de animatie totaal*/`
+`html::view-transition-group(*) {`
+    `animation-duration: 0.8s;`
+    `animation-fill-mode: both;`
+`}`
+  
+`::view-transition-new(flower){`
+    `animation-timing-function: ease-out;`
+`}`
+
+
+`/* ------- FLOWER ANIMATION-------- */`
+
+
+`@keyframes flower-rotate{`
+  `from{`
+    `transform: scale(1);`
+    `transform: rotate(0deg);`
+  `}`
+  `to{`
+    `transform: scale(60);`
+    `transform: rotate(360deg);`
+  `}`
+`} `
 
 
 Dit is me allemaal gelukt dankzij [deze video](https://www.youtube.com/watch?v=Bq5GVrXO6jE&t=1668s) van Cyd, waarin ze uitleg geeft over view-transitions. Dus dikke shoutout naar Cyd! Goed, introductie klaar - tijd om uit te leggen hoe ik dit werkend heb gekregen!
