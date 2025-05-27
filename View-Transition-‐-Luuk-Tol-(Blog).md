@@ -11,6 +11,6 @@ Nadat we op school de kans kregen om naar het CSS Day congres (5 & 6 juni) te ga
 
 Of check het live: https://pleasurable-ui-jby7.onrender.com/
 
-Vet toch!
+**Vet toch!**
 
 Dit is me gelukt dankzij [deze video](https://www.youtube.com/watch?v=Bq5GVrXO6jE&t=1668s) van Cyd, waarin ze uitleg geeft over view-transitions. Dus dikke shoutout naar Cyd! Goed, introductie klaar - tijd om uit te leggen hoe ik dit werkend heb gekregen!
