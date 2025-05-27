@@ -38,7 +38,7 @@ Dit is het belangrijkste! Dit is de bloem waarop de view transition gaat gebeure
     left: 0%;
     margin: 0;
     z-index: 1000;
-}
+}`
 
 Stukje code in profile waar de bloem naar toe transitioned, dit is erg belangrijk omdat de 'oude' bloem vergroot in de 'nieuwe' die zich bevind op de profile, en andersom. In javascript verwijder ik deze class, nadat de animatie is gedaan. Dit is niet nodig, maar wel handig zodat je DOM niet op de profile word aangepast.
 
