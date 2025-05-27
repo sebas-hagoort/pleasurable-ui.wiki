@@ -7,8 +7,10 @@ Wat nou als je een coole animatie wil hebben tussen twee pagina's, in alleen CSS
 
 Nadat we op school de kans kregen om naar het CSS Day congres (5 & 6 juni) te gaan, ben ik hier meer mee gaan experimenteren. Ik wilde een animatie maken tussen de homepage en een profielpagina, waarbij een bloem je hele scherm overneemt en dan switcht naar de nieuwe pagina. Dit is wat ik heb gemaakt:
 
-https://github.com/user-attachments/assets/9c884e6a-4a64-41d2-b303-926fac230b82
+![2025-05-2715-36-05-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/c7571003-09d8-405d-b965-583ff744fdda)
 
 Of check het live: https://pleasurable-ui-jby7.onrender.com/
+
+Vet toch!
 
 Dit is me gelukt dankzij [deze video](https://www.youtube.com/watch?v=Bq5GVrXO6jE&t=1668s) van Cyd, waarin ze uitleg geeft over view-transitions. Dus dikke shoutout naar Cyd! Goed, introductie klaar - tijd om uit te leggen hoe ik dit werkend heb gekregen!
