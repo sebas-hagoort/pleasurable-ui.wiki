@@ -44,6 +44,7 @@ Key, nu dat allemaal is gedaan, gaan we aan het vette beginnen. Als je wil kan j
 https://github.com/Sebastiaan-hva/pleasurable-ui/blob/a41553006a0ff40578d7979bdfad1e7d2c2638d7/public/css/stylesheet.css#L343-L395
 
 Om elke line nog even langs te gaan:
+
 1.
 `::view-transition-new(root),
 ::view-transition-old(root) {
@@ -51,5 +52,50 @@ Om elke line nog even langs te gaan:
     animation-fill-mode: both;
     animation-timing-function: ease-in;
 }`
+
+Hierin pas ik alles aan, naast de flower animatie. De volledige DOM (naast bepaalde elementen die ik hieronder style) word weggehaald in 0.1s
+
+2.
+`::view-transition-group(flower){
+    z-index: 1000;
+}`
+
+Ik geef hier de flower group een index mee zodat deze boven alle elementen valt. Dit is zodat de animatie het hele scherm overneemt.
+
+3.
+`::view-transition-new(flower),
+::view-transition-old(flower){
+    animation-duration: 0.8s;
+    animation-fill-mode: both;
+    animation-name: flower-rotate;
+    animation-timing-function: ease-in;
+    overflow: clip;
+    object-fit: cover;
+    cursor: none;
+}`
+
+Hierin geef ik de duur van de animatie aan mee, en de animatie zelf, met behulp van keyframes.
+
+4. 
+`html::view-transition-group(*) {
+    animation-duration: 0.8s;
+    animation-fill-mode: both;
+}`
+
+Dit is de duur van alle animaties binnen de volledige DOM, en alle groups. Dit is zodat de kaartjes eigenlijk weg-faden, terwijl de bloem zolang duurt.
+
+5. 
+En als laatste de animatie:
+
+`@keyframes flower-rotate{
+  from{
+    transform: scale(1);
+    transform: rotate(0deg);
+  }
+  to{
+    transform: scale(60);
+    transform: rotate(360deg);
+  }
+} `
 
 Dit is me allemaal gelukt dankzij [deze video](https://www.youtube.com/watch?v=Bq5GVrXO6jE&t=1668s) van Cyd, waarin ze uitleg geeft over view-transitions. Dus dikke shoutout naar Cyd! Goed, introductie klaar - tijd om uit te leggen hoe ik dit werkend heb gekregen!
