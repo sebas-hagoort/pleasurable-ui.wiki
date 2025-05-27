@@ -1,7 +1,7 @@
 
-[Bloem met ::view-transition](https://developer.mozilla.org/en-US/docs/Web/CSS/::view-transition)
+# [Bloem met ::view-transition](https://developer.mozilla.org/en-US/docs/Web/CSS/::view-transition)
 
-# Introductie
+## Introductie
 
 Wat nou als je een coole animatie wil hebben tussen twee pagina's, in alleen CSS en HTML? BAM, daar heb je ::view-transition voor. Dit attribuut maakt het mogelijk om niet alleen cross-page, maar ook same-page view transitions te maken tussen elementen op je website. En het beste? Je hebt hier bijna geen JavaScript voor nodig!
 
