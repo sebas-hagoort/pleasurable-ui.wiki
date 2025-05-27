@@ -39,14 +39,14 @@ Dit is het belangrijkste! Dit is de bloem waarop de view transition gaat gebeure
 }
 `
 Stukje code in profile waar de bloem naar toe transitioned, dit is erg belangrijk omdat de 'oude' bloem vergroot in de 'nieuwe' die zich bevind op de profile, en andersom. In javascript verwijderd ik deze class, nadat de animatie is gedaan:
-`// Hide de 'new-flower' na animatie duur.
-setTimeout(() => {
-    flowerNew.style.display = 'none'
-}, animationDuration)
+> `// Hide de 'new-flower' na animatie duur.
+> setTimeout(() => {
+>     flowerNew.style.display = 'none'
+> }, animationDuration)
 
-//Beforeunload: Zorgt ervoor dat voordat je de site verlaat, de new-flower weer woord gedisplayed. Dit is nodig omdat deze op display none staat om niet met de DOM te interacten https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeunload_event
-addEventListener("beforeunload", (event) => { 
-    flowerNew.style.display = 'block'
-})`
+> //Beforeunload: Zorgt ervoor dat voordat je de site verlaat, de new-flower weer woord gedisplayed. Dit is nodig omdat deze op display none staat om niet met de DOM te interacten https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeunload_event
+> addEventListener("beforeunload", (event) => { 
+>     flowerNew.style.display = 'block'
+> })`
 
 Dit is me allemaal gelukt dankzij [deze video](https://www.youtube.com/watch?v=Bq5GVrXO6jE&t=1668s) van Cyd, waarin ze uitleg geeft over view-transitions. Dus dikke shoutout naar Cyd! Goed, introductie klaar - tijd om uit te leggen hoe ik dit werkend heb gekregen!
