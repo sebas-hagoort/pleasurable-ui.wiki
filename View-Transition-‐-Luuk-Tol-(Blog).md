@@ -40,5 +40,9 @@ Dit is het belangrijkste! Dit is de bloem waarop de view transition gaat gebeure
 
 Stukje code in profile waar de bloem naar toe transitioned, dit is erg belangrijk omdat de 'oude' bloem vergroot in de 'nieuwe' die zich bevind op de profile, en andersom. In javascript verwijder ik deze class, nadat de animatie is gedaan. Dit is niet nodig, maar wel handig zodat je DOM niet op de profile word aangepast.
 
+Key, nu dat allemaal is gedaan, gaan we aan het vette beginnen. Als je wil kan je mijn volledige code hier zien:
+
+https://github.com/Sebastiaan-hva/pleasurable-ui/blob/a41553006a0ff40578d7979bdfad1e7d2c2638d7/public/css/stylesheet.css#L343-L395
+
 
 Dit is me allemaal gelukt dankzij [deze video](https://www.youtube.com/watch?v=Bq5GVrXO6jE&t=1668s) van Cyd, waarin ze uitleg geeft over view-transitions. Dus dikke shoutout naar Cyd! Goed, introductie klaar - tijd om uit te leggen hoe ik dit werkend heb gekregen!
